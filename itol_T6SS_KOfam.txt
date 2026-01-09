@@ -1,0 +1,27 @@
+DATASET_HEATMAP
+SEPARATOR COMMA
+DATASET_LABEL,T6SS_combined
+FIELD_LABELS,impN,impM,impL,impK,impJ,impI,impH,impG,impF,impE,impD,impC,impB,impA,hcp,vgrG,K11905,vasD,vasG,vasI,vasJ,vasL,fha1,lip3,hsiF3
+COLOR_MIN,#d62728
+COLOR_MAX,#2ca02c
+DATA
+Serratia_symbiotica_str._Cinara,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0
+Serratia_marcescens_subsp._marcescens_Db11,1,1,1,1,1,1,0,1,0,1,1,1,0,0,0,0,1,1,1,0,1,1,1,1,1
+Serratia_inhibens_PRI-2C_strain_PRI-2c,1,0,1,1,1,1,0,1,1,1,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1
+Serratia_marcescens_SM39,1,1,1,1,1,1,0,1,0,0,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1
+Serratia_plymuthica_strain_V4,1,0,1,1,1,1,1,0,0,1,0,0,0,1,0,1,1,1,1,0,1,1,1,1,1
+Serratia_fonticola_strain_DSM,1,0,1,1,1,0,0,0,1,1,1,0,0,1,1,0,1,1,1,1,1,1,1,1,1
+Serratia_liquefaciens_strain_HUMV-21,0,1,1,1,1,1,0,0,0,1,0,0,0,0,0,1,1,1,1,0,1,1,1,1,1
+Serratia_sp._SCBI,1,0,1,1,1,1,0,1,0,1,1,1,0,0,0,0,1,1,1,0,1,1,1,1,1
+Serratia_sp._FS14,1,0,1,1,1,1,0,1,0,1,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1
+Serratia_plymuthica_AS9,1,1,1,1,1,1,1,0,0,1,0,0,0,1,0,1,1,1,1,0,0,1,1,1,0
+Serratia_liquefaciens_ATCC_27592,0,1,1,1,1,1,0,0,0,1,0,0,0,1,0,1,0,1,1,0,1,1,1,1,0
+Serratia_plymuthica_4Rx13,1,0,1,1,1,1,1,0,0,1,0,0,0,1,0,0,0,1,1,0,1,1,1,1,0
+Serratia_sp._AS13,1,1,1,1,1,1,1,0,0,1,0,0,0,1,0,1,1,1,1,0,0,1,1,1,0
+Serratia_plymuthica_S13,1,0,1,1,1,1,0,0,0,1,0,0,0,1,0,1,1,1,1,0,1,1,1,1,0
+Serratia_marcescens_WW4,1,1,1,1,1,1,0,1,0,1,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1
+Serratia_marcescens_strain_FDAARGOS_65,1,1,1,1,1,1,0,1,1,0,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1
+Serratia_symbiotica_strain_CWBI-2.3,1,0,1,1,0,1,0,0,1,1,0,0,0,0,0,1,1,1,1,0,0,1,1,1,0
+Serratia_marcescens_strain_CAV1492,1,1,1,1,1,1,0,1,0,0,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1
+Serratia_sp._FGI94,1,1,1,1,1,1,0,1,1,1,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1
+Serratia_sp._AS12,1,1,1,1,1,1,1,0,0,1,0,0,0,1,0,1,1,1,1,0,0,1,1,1,0
